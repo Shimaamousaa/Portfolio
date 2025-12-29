@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="This Site is About Me.">
+    <meta name="keywords" content="html,css,js,react">
+    <meta name="author"   content="Shimaa Mousaa">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="./styles/style.css">
+    <link rel="stylesheet" href="./styles/responsive.css">
+    <title>Shimaa Mousaa</title>
+</head>
+
+<body>
+    <!-- navbar -->
+    <header>
+        <a href="#" class="logo">Shimaa</a>
+        <button class="menu-toggle">
+            <i class="fas fa-bars"></i>
+        </button>
+        <nav class="navigation">
+          <a href="#main-section">Home</a>
+          <a href="#about">About</a>
+          <a href="#my-skills">Skills</a>
+          <a href="#projects">Projects</a>
+          <a href="#contact-us" id="contact">Contact Us</a>
+        </nav>
+    </header>
+
+    <!-- Main -->
+    <main>
+        <section class="section" id="main-section"> 
+            <div>
+                <h2>Hi! I'm Simaa Mousaa <br><span>Front-End Developer</span></h2>
+                <h3>I create secure, responsive, and fast websites that deliver an exceptional experience on any device.</h3>
+                <a href="#projects" class="main-btn">View My Work</a>
+                <div class="social-icons">
+                <a href="https://www.linkedin.com/in/shimaa-mousaa-5a6745383?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=ios_app"><i class="fa-brands fa-linkedin"></i></a>
+                <a href="https://www.facebook.com/profile.php?id=61580096383672&mibextid=wwXIfr"><i class="fa-brands fa-facebook"></i></a>
+                <a href="https://github.com/Shimaamousaa"><i class="fa-brands fa-github"></i></a>
+                <a href="https://www.instagram.com/shimaamousaa77?igsh=M3Zqd3VmMXdraDdq&utm_source=qr"><i class="fa-brands fa-instagram"></i></a> 
+                </div>
+            </div>
+            <div class="avatar">
+              <img src="./assets/images/myimg.jpg" alt="Shimaa Avatar" class="profile-avatar">
+            </div> 
+
+        </section>
+
+        <!-- about section -->
+        <section id="about" class="section">
+        <div>
+        <h2>Who Am I?</h2>
+        <p>
+          Hi, I'm Shimaa Mousaa, a front-end developer skilled in React, HTML, CSS, and JavaScript. I enjoy building modern, responsive, and user-friendly interfaces.
+        </p>
+        <p>
+          I completed Front-End training with NTI, studied Intro to Web with ITI, and I'm currently pursuing the Full Stack track with SEF to expand my skills.
+        </p>
+        </div>
+        </section>
+
+        <!-- my-skills section -->
+        <section id="my-skills" class="section">
+        <div>
+          <h2>My Skills</h2>
+          <div class="skills">
+            <div class="skill-item"><h3><i class="fa-brands fa-html5"></i><br>HTML5</h3></div>
+            <div class="skill-item"><h3><i class="fa-brands fa-css3-alt"></i><br>Css3</h3></div>
+            <div class="skill-item"><h3><i class="fa-brands fa-js"></i><br>JavaScript</h3></div>
+            <div class="skill-item"><h3><i class="fa-brands fa-react"></i><br>React</h3></div>
+            <div class="skill-item"><h3><i class="fa-brands fa-bootstrap"></i><br>BootStrap</h3></div>
+            <div class="skill-item"><h3><i class="fa-brands fa-github fa-git"></i><br>Git & GitHub</h3></div>
+          </div>
+        </div>
+        </section>
+
+        <!-- my-education section -->
+        <section id="my-education" class="section">
+            <div>
+            <h2>My Education</h2>
+            </div>
+            <div class="education-items">
+            <p><i class="fas fa-graduation-cap icon"></i> Bachelor’s Degree in Computer Science and Artificial Intelligence </p>
+            <p><i class="fas fa-university icon"></i> Assiut National University | Faculty of Computers and Artificial Intelligence </p>
+            </div>
+        </section>
+
+        <!-- projects -->
+<section id="projects" class="section">
+  <h2>My Projects</h2>
+  <div class="projects-container">
+    
+    <div class="project-card">
+      <img src="./assets/images/vercel.png" alt="Portfolio project">
+      <div class="project-content">
+        <h3>Project1SEF</h3>
+        <p>Hotel website created as an early practical project using HTML and CSS with simple pages, clean layout, and basic interactive elements plus.</p>
+        <a href="project1-sef.vercel.app" target="_blank" class="project-btn">View Project</a>
+      </div>
+    </div>
+
+    <div class="project-card">
+      <img src="./assets/images/nti-vercel.png" alt="Agency Landing Page project">
+      <div class="project-content">
+        <h3>Final Project NTI</h3>
+        <p>Restaurant website built from scratch using HTML, CSS, and JS with responsive pages, modern layout, and smooth interactive features. </p>
+        <a href="final-project-nti-nine.vercel.app" class="project-btn">View Project</a>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+    </main>
+
+    <!-- contact section -->
+      <section id="contact-us">
+      <div class="contact-description">
+          <h2>Contact Me</h2>
+          <p>I'd love to hear from you! Feel free to get in touch.</p> 
+      </div>
+        <!-- contactForm -->
+            <div class="contact-container">
+    <form>
+        <div class="name">
+            <label for="name">Your Name</label><br>
+            <input id="name" type="text" name="Name" placeholder="Enter Your Name" required>
+        </div> 
+        <div class="e-mail">
+            <label for="email">Email Address</label><br>
+            <input id="email" type="email" name="Email" placeholder="Enter Your Email" required>
+        </div>
+        <div class="country">
+            <label for="country">Country</label><br>
+            <input id="country" type="text" name="country" placeholder="Enter Your County" required >
+        </div>
+        <div class="subject">
+            <label for="subject">Subject</label><br>
+            <input id="subject" type="text" name="subject" placeholder="Enter Subject" required >
+        </div>
+        <div class="message">
+            <label for="message">Message</label><br>
+            <textarea id="message" name="message" placeholder="Message..."></textarea>
+        </div>
+        <button class="form-btn">Submit</button>
+    </form>
+          <!-- contact info -->
+      <div class="contact-info">
+        <div class="info-item">
+            <i class="fas fa-envelope"></i>
+            <a href="mailto:Shimaamousaa77@gmail.com">Shimaamousaa77@gmail.com</a>
+        </div>
+        <div class="info-item">
+            <i class="fas fa-phone"></i>
+            <a href="tel:+201005092408 ">+20 1005092408 </a>
+        </div>
+        <div class="info-item">
+            <i class="fas fa-map-marker-alt"></i>
+            <a href="https://www.google.com/maps/place/Assiut,+Egypt" target="_blank"> 
+                Assiut, Egypt
+            </a>
+        </div>
+      </div>
+
+</div>
+    </section>
+    
+          <!-- footer -->
+    <footer>
+        <!-- icons -->
+        <div class="contact-icons">
+            <a href="https://www.linkedin.com/in/shimaa-mousaa-5a6745383?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=ios_app"><i class="fa-brands fa-linkedin"></i></a>
+            <a href="https://www.facebook.com/profile.php?id=61580096383672&mibextid=wwXIfr"><i class="fa-brands fa-facebook"></i></a>
+            <a href="https://github.com/Shimaamousaa"><i class="fa-brands fa-github"></i></a>
+            <a href="https://www.instagram.com/shimaamousaa77?igsh=M3Zqd3VmMXdraDdq&utm_source=qr"><i class="fa-brands fa-instagram"></i></a>
+        </div>
+        <!-- footer links -->
+        <div class="footer-links">
+          <a href="#about">Home</a>
+          <a href="#about">About</a>
+          <a href="#my-skills">Skills</a>
+          <a href="#contact">Contact</a>
+        </div>
+      <p>© Copyright for Shimaa Mousaa Front-end Web Developer 2025</p>
+    </footer>
+
+          <script>
+            document.addEventListener("DOMContentLoaded", function () {
+              const menuToggle = document.querySelector(".menu-toggle");
+              const menuIcon = menuToggle.querySelector("i");
+              const nav = document.querySelector(".navigation");
+
+              if (menuToggle && nav) {
+                menuToggle.addEventListener("click", function () {
+                  nav.classList.toggle("show");
+                  menuToggle.classList.toggle("open");
+
+                  if (menuToggle.classList.contains("open")) {
+                    menuIcon.classList.remove("fa-bars");
+                    menuIcon.classList.add("fa-times"); 
+                  } else {
+                    menuIcon.classList.remove("fa-times");
+                    menuIcon.classList.add("fa-bars");
+                  }
+                });
+              }
+            });
+          </script>
+
+</body>
+</html>
